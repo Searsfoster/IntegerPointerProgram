@@ -1,0 +1,29 @@
+Start
+    Declare three integer variables: num1, num2, num3
+    Prompt user: "Enter three integer values:"
+    Input num1, num2, num3
+
+    // Dynamically allocate memory for three integer pointers
+    Create pointer1 = new int
+    Create pointer2 = new int
+    Create pointer3 = new int
+
+    // Store variable values in dynamic memory
+    *pointer1 = num1
+    *pointer2 = num2
+    *pointer3 = num3
+
+    // Display variable contents
+    Print "Values of variables:"
+    Print num1, num2, num3
+
+    // Display pointer addresses and values
+    Print "Values of pointers (memory contents):"
+    Print *pointer1, *pointer2, *pointer3
+
+    // Free dynamically allocated memory
+    delete pointer1
+    delete pointer2
+    delete pointer3
+
+End
